@@ -44,13 +44,13 @@ public:
 	{ }
 	
 	//! solve Poisson's equation Du=f
-	virtual double solve( grid_hierarchy& f, grid_hierarchy& u ) = 0;
+	virtual real_t solve( grid_hierarchy& f, grid_hierarchy& u ) = 0;
 	
 	//! compute the gradient of u
-	virtual double gradient( int dir, grid_hierarchy& u, grid_hierarchy& Du ) = 0;
+	virtual real_t gradient( int dir, grid_hierarchy& u, grid_hierarchy& Du ) = 0;
 	
 	//! compute the gradient and add
-	virtual double gradient_add( int dir, grid_hierarchy& u, grid_hierarchy& Du ) = 0;
+	virtual real_t gradient_add( int dir, grid_hierarchy& u, grid_hierarchy& Du ) = 0;
 	
 };
 
@@ -106,13 +106,13 @@ public:
 	{ }
 	
 	//! solve Poisson's equation Du=f
-	double solve( grid_hierarchy& f, grid_hierarchy& u );
+	real_t solve( grid_hierarchy& f, grid_hierarchy& u );
 	
 	//! compute the gradient of u
-	double gradient( int dir, grid_hierarchy& u, grid_hierarchy& Du );
+	real_t gradient( int dir, grid_hierarchy& u, grid_hierarchy& Du );
 	
 	//! compute the gradient and add
-	double gradient_add( int dir, grid_hierarchy& u, grid_hierarchy& Du );
+	real_t gradient_add( int dir, grid_hierarchy& u, grid_hierarchy& Du );
 	
 protected:
 	
@@ -162,13 +162,13 @@ public:
 	{ }
 	
 	//! solve Poisson's equation Du=f
-	double solve( grid_hierarchy& f, grid_hierarchy& u );
+	real_t solve( grid_hierarchy& f, grid_hierarchy& u );
 	
 	//! compute the gradient of u
-	double gradient( int dir, grid_hierarchy& u, grid_hierarchy& Du );
+	real_t gradient( int dir, grid_hierarchy& u, grid_hierarchy& Du );
 	
 	//! compute the gradient and add
-	double gradient_add( int dir, grid_hierarchy& u, grid_hierarchy& Du ){ return 0.0; }
+	real_t gradient_add( int dir, grid_hierarchy& u, grid_hierarchy& Du ){ return 0.0; }
 	
 	
 };

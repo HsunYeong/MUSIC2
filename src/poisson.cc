@@ -946,7 +946,6 @@ void poisson_hybrid(T &f, int idir, int order, bool periodic, bool deconvolve_ci
 /**************************************************************************************/
 
 template void poisson_hybrid<MeshvarBnd<real_t>>(MeshvarBnd<real_t> &f, int idir, int order, bool periodic, bool deconvolve_cic);
-template void poisson_hybrid<MeshvarBnd<float>>(MeshvarBnd<float> &f, int idir, int order, bool periodic, bool deconvolve_cic);
 
 namespace
 {

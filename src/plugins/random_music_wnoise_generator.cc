@@ -578,7 +578,7 @@ music_wnoise_generator<T>::music_wnoise_generator(music_wnoise_generator<T> &rc,
   real_t *rcoarse = new real_t[nxc * nyc * (nzc + 2)];
   complex_t *ccoarse = reinterpret_cast<complex_t *>(rcoarse);
 
-  fftw_plan pc = FFTW_API(plan_dft_r2c_3d)(nxc, nyc, nzc, rcoarse, ccoarse, FFTW_ESTIMATE);
+  fftw_plan_t pc = FFTW_API(plan_dft_r2c_3d)(nxc, nyc, nzc, rcoarse, ccoarse, FFTW_ESTIMATE);
 
 #pragma omp parallel for
   for (int i = 0; i < (int)nxc; i++)
